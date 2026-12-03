@@ -60,6 +60,7 @@ A community-maintained directory of **Better LGU** digital transparency portals 
 | Caloocan City, Metro Manila | [bettercaloocan.org](https://www.bettercaloocan.org/) | [GitHub](https://github.com/angelicatanagras/bettercaloocan) | - | 🟢 Active | [@angelicatanagras](https://github.com/angelicatanagras) |
 | Camaligan, Camarines Sur | [bettercamaligan.vercel.app](https://bettercamaligan.vercel.app) | [GitHub](https://github.com/AFRkrak/bettercamaligan) | - | 🟡 Work in Progress | [@AFRkrak](https://github.com/AFRkrak) |
 | Candaba, Pampanga | - | [GitHub](https://github.com/bulsu-kpdeguzman/bettercandaba) | - | 🟡 Work in Progress | [@bulsu-kpdeguzman](https://github.com/bulsu-kpdeguzman) |
+| Candelaria, Quezon | - | 🔵 Planned |[GitHub](https://github.com/Cydroid27)|
 | Carigara, Leyte | [bettercarigara.org](https://bettercarigara.org) | [GitHub](https://github.com/severinolorillajr/bettercarigara) | - | 🟡 Work in Progress | [@dauganz09](https://github.com/dauganz09), [@severinolorillajr](https://github.com/severinolorillajr) |
 | Carmona City, Cavite | [bettercarmona.org](https://bettercarmona.org) | [GitHub](https://github.com/carlolim/bettercarmona) | - | 🟢 Active | [@carlolim](https://github.com/carlolim) |
 | Catanduanes Province | [bettercatanduanes.org](https://bettercatanduanes.org) | [GitHub](https://github.com/VLDCNDN/bettercatanduanes) | [Facebook](https://www.facebook.com/bettercatanduanes) | 🟢 Active | [@VLDCNDN](https://github.com/VLDCNDN) |
